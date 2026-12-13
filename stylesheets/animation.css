@@ -1,0 +1,302 @@
+/* ===== Анимации: циклы, hover, клик (чекбоксы/радио + :has) =====
+   Правила для переноса в Figma (Motion / Smart Animate):
+   • состояния = transform / opacity / цвет, поэтому каждое :hover и :checked — это отдельный вариант фрейма;
+   • бесконечные циклы вынесены в свойства rotate / scale / translate, чтобы не мешать transform-состояниям. */
+
+:root {
+  --ease: cubic-bezier(0.65, 0, 0.35, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ---------- ключевые кадры ---------- */
+@keyframes spin { to { rotate: 360deg; } }
+@keyframes drift {
+  0%, 100% { translate: 0 0; }
+  50% { translate: calc(var(--u) * 14) calc(var(--u) * -18); }
+}
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 calc(var(--u) * -10); }
+}
+@keyframes pulse {
+  0%, 100% { scale: 1; }
+  50% { scale: 1.07; }
+}
+@keyframes beat {
+  0%, 100% { scale: 1; }
+  45% { scale: 1.14; }
+  60% { scale: 0.96; }
+}
+@keyframes blink {
+  0%, 90%, 100% { scale: 1 1; }
+  94% { scale: 1 0.08; }
+}
+@keyframes look {
+  0%, 100% { translate: 0 0; }
+  30% { translate: calc(var(--u) * -9) 0; }
+  65% { translate: calc(var(--u) * 9) 0; }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes rise {
+  from { transform: translateY(35%); opacity: 0; }
+}
+@keyframes pop {
+  from { transform: scale(0.3); opacity: 0; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+}
+@keyframes drop {
+  from { transform: translateY(-60%); opacity: 0; }
+}
+@keyframes grow {
+  from { width: 0; }
+}
+@keyframes lid {
+  from { transform: scaleY(0); }
+}
+@keyframes shake {
+  0%, 100% { translate: 0 0; }
+  25% { translate: calc(var(--u) * -6) 0; }
+  75% { translate: calc(var(--u) * 6) 0; }
+}
+
+/* ---------- вступление (один раз при загрузке) ---------- */
+.hero__rays,
+.hero__rings { animation: fade 1.6s var(--ease) backwards; }
+.disc { animation: pop 1.2s var(--out) 0.1s backwards; }
+.figure { animation: rise 1.2s var(--out) 0.4s backwards; }
+.hood-eye__lid { animation: lid 0.7s var(--ease) 1.4s backwards; }
+.keyhole { animation: pop 0.8s var(--spring) 1.2s backwards; }
+.letter--0 { animation: rise 1s var(--out) 0.5s backwards; }
+.letter--1 { animation: rise 1s var(--out) 0.6s backwards; }
+.letter--2 { animation: rise 1s var(--out) 0.7s backwards; }
+.letter--3 { animation: rise 1s var(--out) 0.8s backwards; }
+.letter--4 { animation: rise 1s var(--out) 0.9s backwards; }
+.hero__bar { animation: grow 1.2s var(--ease) 1.1s backwards; }
+
+/* ---------- бесконечные циклы ---------- */
+.hero__rays { animation: fade 1.6s var(--ease) backwards, spin 240s linear infinite; }
+.hero__ticks { animation: spin 120s linear infinite; }
+.hero__dash { animation: spin 60s linear infinite reverse; }
+.hero__pixels { animation: drift 9s ease-in-out infinite; }
+.hood-eye__pupil { animation: look 7s ease-in-out infinite; }
+.hood-eye { animation: blink 6s ease-in-out infinite; }
+.keyhole__red { animation: beat 3.2s ease-in-out infinite; }
+
+.marquee__track { animation: marquee 22s linear infinite; }
+.marquee__star { animation: spin 9s linear infinite; }
+
+.b1 .eye__in { animation: blink 5s ease-in-out -1s infinite; }
+.b2 .eye__in { animation: blink 6s ease-in-out -2.2s infinite; }
+.b3 .eye__in { animation: blink 4.6s ease-in-out -3.1s infinite; }
+.b4 .eye__in { animation: blink 7s ease-in-out -4s infinite; }
+.field__dash { animation: spin 50s linear infinite; }
+.field__ring { animation: pulse 4s ease-in-out infinite; }
+.center__look { animation: look 7s ease-in-out infinite; }
+
+.vortex__spiral { animation: spin 60s linear infinite; }
+.vortex--b .vortex__spiral { animation-direction: reverse; animation-duration: 75s; }
+.vortex__core { animation: beat 3s ease-in-out infinite; }
+.vortices__pixels,
+.footer__pixels { animation: drift 12s ease-in-out infinite; }
+.moon img { animation: float 6s ease-in-out infinite; }
+.moon--1 img { animation-delay: -0.8s; }
+.moon--2 img { animation-delay: -1.6s; }
+.moon--3 img { animation-delay: -2.4s; }
+.moon--4 img { animation-delay: -3.2s; }
+.moon--5 img { animation-delay: -4s; }
+.moon--6 img { animation-delay: -4.8s; }
+.moon--7 img { animation-delay: -5.6s; }
+
+/* ---------- переходы (то, что превращается в Smart Animate) ---------- */
+.hero__rays,
+.hero__rings,
+.hero__pixels,
+.hero__dash,
+.hero__ticks,
+.disc__base,
+.disc__shadow,
+.figure__img,
+.hood-eye__lid,
+.hood-eye__pupil,
+.keyhole__red,
+.keyhole__dark,
+.hero__bar {
+  transition: transform 1.2s var(--ease), opacity 1.2s var(--ease), width 0.9s var(--ease), filter 0.6s;
+}
+.disc__eclipse { transition: transform 1.6s var(--ease); transform: translateX(105%); }
+.letter { transition: transform 0.7s var(--spring); transform-origin: 50% 100%; }
+.letter__red { transform: translateY(101%); transition: transform 0.55s var(--ease); }
+.footer__meta { transition: color 0.4s, letter-spacing 0.6s var(--ease), transform 0.6s var(--ease); }
+
+/* ---------- HERO: hover ---------- */
+.hero:has(.figure:hover) .hood-eye__lid { transform: scale(1.15, 1.5); }
+.hero:has(.figure:hover) .hood-eye__pupil { transform: scale(1.3); }
+.hero:has(.figure:hover) .hero__rays { transform: scale(1.06); }
+.hero:has(.figure:hover) .hero__dash { transform: scale(1.04); }
+.figure:hover .figure__img { transform: translateY(-1%); }
+.hero:has(.keyhole:hover) .keyhole__red { filter: drop-shadow(0 0 calc(var(--u) * 18) var(--red)); }
+.keyhole:hover { transform: scale(1.12); }
+.keyhole { transition: transform 0.5s var(--spring); }
+.keyhole:active { transform: scale(0.92); }
+.disc:hover .disc__base { transform: scale(1.03); }
+.disc:hover .disc__shadow { transform: translateX(-9%); }
+.disc:hover ~ .hero__rings { opacity: 0.55; }
+
+.letter:hover { transform: translateY(-2.5%); }
+.letter:hover .letter__red { transform: translateY(0); }
+.letter:active { transform: translateY(0) scale(0.96); }
+.hero:hover .hero__bar { width: calc(var(--u) * 360); }
+
+/* ---------- HERO: клик ---------- */
+/* 1. фигура: «проснуться» */
+.hero:has(.figure .toggle:checked) .hood-eye__lid { transform: scale(1.5, 2.1); }
+.hero:has(.figure .toggle:checked) .hood-eye__pupil { transform: scale(1.5); }
+.hero:has(.figure .toggle:checked) .hero__rays { transform: scale(1.18); }
+.hero:has(.figure .toggle:checked) .hero__rings { transform: scale(1.08); opacity: 0.4; }
+.hero:has(.figure .toggle:checked) .hero__dash { transform: scale(1.12); }
+.hero:has(.figure .toggle:checked) .hero__ticks { transform: scale(0.94); }
+.hero:has(.figure .toggle:checked) .hero__pixels { transform: scale(1.3); opacity: 0.55; }
+.hero:has(.figure .toggle:checked) .disc__base { transform: scale(1.05); }
+.hero:has(.figure .toggle:checked) .figure__img { transform: translateY(-2%) scale(1.03); }
+
+/* 2. замочная скважина: открыть */
+.keyhole__dark { transform-origin: 50% 24%; }
+.hero:has(.keyhole .toggle:checked) .keyhole__dark { transform: scale(2.6); }
+.hero:has(.keyhole .toggle:checked) .keyhole__red { filter: drop-shadow(0 0 calc(var(--u) * 26) var(--red)); }
+.hero:has(.keyhole .toggle:checked) .hero__rays { transform: scale(1.28); }
+.hero:has(.keyhole .toggle:checked) .letter__red { transform: translateY(0); }
+.hero:has(.keyhole .toggle:checked) .letter--1 .letter__red { transition-delay: 0.1s; }
+.hero:has(.keyhole .toggle:checked) .letter--2 .letter__red { transition-delay: 0.2s; }
+.hero:has(.keyhole .toggle:checked) .letter--3 .letter__red { transition-delay: 0.3s; }
+.hero:has(.keyhole .toggle:checked) .letter--4 .letter__red { transition-delay: 0.4s; }
+
+/* 3. диск: затмение */
+.disc:has(.toggle:checked) .disc__eclipse { transform: translateX(0); }
+.disc:has(.toggle:checked) .disc__shadow { opacity: 0; }
+.hero:has(.disc .toggle:checked) .hero__dash { transform: scale(0.9); opacity: 0.4; }
+.hero:has(.disc .toggle:checked) .hero__ticks { transform: scale(1.06); }
+
+/* 4. буквы: каждая меняет форму и остаётся красной */
+.letter:has(.toggle:checked) .letter__red { transform: translateY(0); }
+.letter--0:has(.toggle:checked) { transform: translateY(-5%) rotate(-4deg); transform-origin: 0 100%; }
+.letter--1:has(.toggle:checked) { transform: scaleX(-1); }
+.letter--2:has(.toggle:checked) { transform: translateY(-6%) skewX(-8deg); }
+.letter--3:has(.toggle:checked) { transform: rotate(180deg); transform-origin: 50% 50%; }
+.letter--4:has(.toggle:checked) { transform: scale(1.06) rotate(3deg); transform-origin: 100% 100%; }
+
+/* ---------- БЕГУЩАЯ СТРОКА ---------- */
+.marquee__label { transition: background-color 0.7s var(--ease), color 0.7s var(--ease); }
+.marquee__label:hover .marquee__track { animation-play-state: paused; }
+.marquee__label:hover .marquee__star { animation-duration: 2.5s; }
+.marquee__word { transition: color 0.4s, transform 0.5s var(--spring); }
+.marquee__word:hover { color: var(--white); transform: translateY(-6%) skewX(-6deg); }
+.marquee__label:has(.toggle:checked) { background: var(--black); color: var(--red); }
+.marquee__label:has(.toggle:checked) .marquee__track { animation-direction: reverse; }
+.marquee__label:has(.toggle:checked) .marquee__word:hover { color: var(--white); }
+
+/* ---------- ПОЛЕ ГЛАЗ ---------- */
+.field__h { transition: transform 0.7s var(--ease), color 0.5s, letter-spacing 0.7s var(--ease); }
+.field__h--left:hover { color: var(--red); transform: translateX(3%); }
+.field__h--right:hover { color: var(--white); transform: translateX(-3%); }
+.eye { transition: transform 0.55s var(--spring), opacity 0.4s; }
+.eye__in { transition: transform 0.7s var(--ease); }
+.eye__shape--red { transition: opacity 0.35s; }
+.eye__pupil { transition: transform 0.45s var(--spring); }
+.field__ring,
+.field__dash { transition: transform 1.2s var(--ease), opacity 1s; }
+.center__eye,
+.center__look { transition: transform 0.9s var(--spring), opacity 0.6s; }
+
+/* волна по глазам при наведении на поле (задержка = расстояние от центра) */
+.field:hover .eye { --s: 1.2; transition-delay: var(--d); }
+.field .eye:hover { --s: 2.1; opacity: 1; z-index: 5; transition-delay: 0s; }
+.field .eye:hover .eye__shape--red { opacity: 1; }
+.field .eye:hover .eye__pupil { transform: translate(calc(-50% - var(--ox) * 1.6), -50%) scale(1.2); }
+.field .eye:active { --s: 1.7; }
+/* клик по глазу: краснеет и остаётся увеличенным */
+.field .eye:has(.toggle:checked) { --s: 1.6; opacity: 1; z-index: 4; transition-delay: 0s; }
+.field .eye:has(.toggle:checked) .eye__shape--red { opacity: 1; }
+.field .eye:has(.toggle:checked) .eye__pupil { transform: translate(-50%, -50%) scale(1.3); }
+
+/* центральный глаз */
+.center:hover .center__eye { transform: scale(1.12); }
+.field:has(.center:hover) .field__ring { transform: scale(1.12); }
+.field:has(.center:hover) .field__dash { transform: scale(1.08); }
+.center:active .center__eye { transform: scale(0.94); }
+/* клик: все глаза закрываются волной, центральный закрывается последним */
+.field:has(.center .toggle:checked) .eye__in { transform: scaleY(0.06); transition-delay: var(--d); }
+.field:has(.center .toggle:checked) .center__eye { transform: scaleY(0.12); transition-delay: 1.1s; }
+.field:has(.center .toggle:checked) .center__look { opacity: 0; transition-delay: 0.9s; }
+.field:has(.center .toggle:checked) .field__ring { transform: scale(1.7); opacity: 0.2; }
+.field:has(.center .toggle:checked) .field__dash { transform: scale(1.35); opacity: 0.3; }
+.field:has(.center .toggle:checked) .field__h--left { color: var(--red); }
+.field:has(.center .toggle:checked) .field__h--right { color: var(--white); }
+.vortex { transition: transform 0.9s var(--spring), opacity 0.7s; }
+.vortex__spin { transition: transform 1.8s var(--ease), opacity 1.2s; }
+.vortex__hole { transform: scale(0); transition: transform 1.5s var(--ease); }
+.vortex .vortex__core { transition: transform 1.4s var(--ease), filter 0.8s; }
+
+.vortex:hover { transform: scale(1.04); }
+.vortex:hover .vortex__spin { transform: rotate(140deg) scale(1.08); }
+.vortex:hover .vortex__core { transform: translate(-50%, -50%) rotate(90deg) scale(1.15); }
+.vortex:active { transform: scale(0.97); }
+.vortices:has(.vortex--a:hover) .vortex--b,
+.vortices:has(.vortex--b:hover) .vortex--a { opacity: 0.5; transform: scale(0.95); }
+
+/* клик: воронка схлопывается в чёрную дыру, второй клик возвращает */
+.vortex:has(.toggle:checked) .vortex__hole { transform: scale(1); }
+.vortex:has(.toggle:checked) .vortex__spin { transform: rotate(720deg) scale(0.04); opacity: 0; }
+.vortex:has(.toggle:checked) .vortex__core { transform: translate(-50%, -50%) scale(1.5); filter: brightness(0); }
+
+/* ---------- ПОДВАЛ: фазы луны ---------- */
+.moon { transition: transform 0.6s var(--spring), opacity 0.5s; }
+.moon img { transition: filter 0.6s; }
+.moon:hover { transform: translateY(-8%) scale(1.25); }
+.moon:active { transform: scale(0.92); }
+.moon:has(.toggle:checked) { transform: translateY(-12%) scale(1.45); }
+.moon:has(.toggle:checked) img { filter: drop-shadow(0 0 calc(var(--u) * 16) var(--red)); }
+.moons:has(.toggle:checked) .moon:not(:has(.toggle:checked)) { opacity: 0.4; }
+.moons:has(.toggle:checked) .moon:not(:has(.toggle:checked)):hover { opacity: 1; }
+
+.moons__cap { transform: translateY(40%); transition: opacity 0.6s var(--ease), transform 0.7s var(--out); }
+.moons__cap--def { transform: none; }
+.moons:has(.toggle:checked) .moons__cap--def { opacity: 0; transform: translateY(-40%); }
+.moons:has(.moon--0 .toggle:checked) .moons__cap--0,
+.moons:has(.moon--1 .toggle:checked) .moons__cap--1,
+.moons:has(.moon--2 .toggle:checked) .moons__cap--2,
+.moons:has(.moon--3 .toggle:checked) .moons__cap--3,
+.moons:has(.moon--4 .toggle:checked) .moons__cap--4,
+.moons:has(.moon--5 .toggle:checked) .moons__cap--5,
+.moons:has(.moon--6 .toggle:checked) .moons__cap--6,
+.moons:has(.moon--7 .toggle:checked) .moons__cap--7 { opacity: 1; transform: none; }
+.footer:has(.moons .toggle:checked) .footer__line { opacity: 0.9; }
+.footer__line { transition: opacity 0.8s; }
+.footer__meta:hover { color: var(--red); letter-spacing: 0.5em; }
+
+/* ---------- прокрутка (только CSS, где поддерживается) ---------- */
+@supports (animation-timeline: scroll()) {
+  @keyframes progress { to { transform: scaleX(1); } }
+  @keyframes reveal { from { opacity: 0; translate: 0 calc(var(--u) * 60); } }
+  .progress { animation: progress linear both; animation-timeline: scroll(root); }
+  .marquee,
+  .field,
+  .vortices,
+  .footer {
+    animation: reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

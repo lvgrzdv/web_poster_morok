@@ -1,0 +1,40 @@
+/* ===== Адаптивы =====
+   Постер масштабируется целиком через --u (1u = 1/1280 ширины экрана),
+   здесь — увеличение мелкого текста и перестройка блоков на узких экранах. */
+
+/* планшет */
+@media (max-width: 1024px) {
+  :root { --fs: 1.3; }
+}
+
+/* большой телефон / планшет вертикально */
+@media (max-width: 768px) {
+  :root { --fs: 1.9; }
+
+  /* воронки встают друг под другом */
+  .vortices {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6vw;
+    padding: calc(var(--u) * 90) 0 calc(var(--u) * 90);
+  }
+  .vortex {
+    position: relative;
+    left: auto;
+    top: auto;
+    width: 84vw;
+    height: 84vw;
+  }
+  .vortex--a { order: 1; }
+  .vortex--b { order: 4; }
+  .vortices__pixels { height: 100%; object-fit: cover; }
+
+}
+
+/* телефон */
+@media (max-width: 480px) {
+  :root { --fs: 2.7; }
+  .field__h { font-size: calc(var(--u) * 92); }
+}

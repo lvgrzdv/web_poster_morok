@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MOROK — art space</title>
+    <link rel="stylesheet" href="stylesheets/style.css" />
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+
+    <main class="poster">
+
+      <!-- 1. ГЕРОЙ -->
+      <section class="hero">
+        <img class="hero__rays" src="images/hero-rays.svg" alt="" />
+        <img class="hero__rings" src="images/hero-rings.svg" alt="" />
+        <img class="hero__ticks" src="images/hero-ticks.svg" alt="" />
+        <img class="hero__dash" src="images/hero-dash.svg" alt="" />
+
+        <label class="disc">
+          <input class="toggle" type="checkbox" aria-label="Затмение" />
+          <img class="disc__base" src="images/hero-disc.svg" alt="" />
+          <span class="disc__clip">
+            <img class="disc__shadow" src="images/hero-disc-shadow.svg" alt="" />
+            <img class="disc__eclipse" src="images/hero-eclipse.svg" alt="" />
+          </span>
+        </label>
+
+        <img class="hero__pixels" src="images/hero-pixels.svg" alt="" />
+
+        <label class="figure">
+          <input class="toggle" type="checkbox" aria-label="Разбудить фигуру" />
+          <img class="figure__img" src="images/hero-figure.svg" alt="Фигура в капюшоне" />
+          <span class="figure__hit"></span>
+        </label>
+        <span class="hood-eye">
+          <img class="hood-eye__lid" src="images/hero-eye.svg" alt="" />
+          <img class="hood-eye__pupil" src="images/hero-pupil.svg" alt="" />
+        </span>
+        <label class="keyhole">
+          <input class="toggle" type="checkbox" aria-label="Открыть замочную скважину" />
+          <img class="keyhole__red" src="images/hero-keyhole.svg" alt="" />
+          <img class="keyhole__dark" src="images/hero-keyhole-dark.svg" alt="" />
+        </label>
+
+        <i class="hero__ground"></i>
+
+        <h1 class="title" aria-label="MOROK">
+    <label class="letter letter--0">
+      <input class="toggle" type="checkbox" aria-label="Буква M">
+      <span class="letter__mask"><img class="letter__white" src="images/letter-0w.svg" alt="M"><img class="letter__red" src="images/letter-0r.svg" alt=""></span>
+    </label>
+    <label class="letter letter--1">
+      <input class="toggle" type="checkbox" aria-label="Буква O">
+      <span class="letter__mask"><img class="letter__white" src="images/letter-1w.svg" alt="O"><img class="letter__red" src="images/letter-1r.svg" alt=""></span>
+    </label>
+    <label class="letter letter--2">
+      <input class="toggle" type="checkbox" aria-label="Буква R">
+      <span class="letter__mask"><img class="letter__white" src="images/letter-2w.svg" alt="R"><img class="letter__red" src="images/letter-2r.svg" alt=""></span>
+    </label>
+    <label class="letter letter--3">
+      <input class="toggle" type="checkbox" aria-label="Буква O">
+      <span class="letter__mask"><img class="letter__white" src="images/letter-3w.svg" alt="O"><img class="letter__red" src="images/letter-3r.svg" alt=""></span>
+    </label>
+    <label class="letter letter--4">
+      <input class="toggle" type="checkbox" aria-label="Буква K">
+      <span class="letter__mask"><img class="letter__white" src="images/letter-4w.svg" alt="K"><img class="letter__red" src="images/letter-4r.svg" alt=""></span>
+    </label>
+        </h1>
+
+        <i class="hero__bar"></i>
+        <i class="hero__bar-line"></i>
+      </section>
+
+      <!-- 2. БЕГУЩАЯ СТРОКА -->
+      <section class="marquee">
+        <label class="marquee__label">
+          <input class="toggle" type="checkbox" aria-label="Сменить цвет и направление строки" />
+          <span class="marquee__track"><span class="marquee__group"><span class="marquee__word">МОРОК</span><i class="marquee__star"></i><span class="marquee__word">MOROK</span><i class="marquee__star"></i></span><span class="marquee__group"><span class="marquee__word">МОРОК</span><i class="marquee__star"></i><span class="marquee__word">MOROK</span><i class="marquee__star"></i></span><span class="marquee__group"><span class="marquee__word">МОРОК</span><i class="marquee__star"></i><span class="marquee__word">MOROK</span><i class="marquee__star"></i></span><span class="marquee__group"><span class="marquee__word">МОРОК</span><i class="marquee__star"></i><span class="marquee__word">MOROK</span><i class="marquee__star"></i></span></span>
+        </label>
+      </section>
+
+      <!-- 3. ПОЛЕ ГЛАЗ -->
+      <section class="field">
+        <h2 class="field__h field__h--left">ты смотришь<br />на них</h2>
+        <h2 class="field__h field__h--right">они смотрят<br />на тебя</h2>
+
+        <div class="field__eyes">
+<label class="eye eye--red b1" style="--x:3.69%;--y:25.66%;--w:5.31%;--r:0.02rad;--o:1.00;--d:0.83s;--ox:42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 1"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:10.69%;--y:24.60%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.75s;--ox:42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 2"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:18.36%;--y:23.16%;--w:5.31%;--r:0.08rad;--o:0.45;--d:0.68s;--ox:42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 3"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:27.21%;--y:22.28%;--w:5.31%;--r:0.15rad;--o:0.45;--d:0.60s;--ox:41%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 4"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:36.62%;--y:22.37%;--w:5.31%;--r:0.24rad;--o:0.50;--d:0.54s;--ox:24%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 5"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:45.89%;--y:24.20%;--w:5.31%;--r:0.34rad;--o:0.55;--d:0.48s;--ox:7%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 6"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:54.05%;--y:27.74%;--w:5.31%;--r:0.43rad;--o:0.59;--d:0.45s;--ox:-7%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 7"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:60.51%;--y:31.99%;--w:5.31%;--r:0.49rad;--o:0.61;--d:0.42s;--ox:-19%;--oy:13%"><input class="toggle" type="checkbox" aria-label="Глаз 8"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:65.43%;--y:35.55%;--w:5.31%;--r:0.49rad;--o:0.61;--d:0.42s;--ox:-28%;--oy:11%"><input class="toggle" type="checkbox" aria-label="Глаз 9"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:69.51%;--y:37.43%;--w:5.31%;--r:0.43rad;--o:0.59;--d:0.45s;--ox:-35%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 10"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:73.35%;--y:37.38%;--w:5.31%;--r:0.34rad;--o:0.55;--d:0.48s;--ox:-42%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 11"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:77.34%;--y:35.77%;--w:5.31%;--r:0.24rad;--o:0.50;--d:0.54s;--ox:-42%;--oy:11%"><input class="toggle" type="checkbox" aria-label="Глаз 12"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:81.74%;--y:33.32%;--w:5.31%;--r:0.15rad;--o:0.45;--d:0.60s;--ox:-42%;--oy:12%"><input class="toggle" type="checkbox" aria-label="Глаз 13"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:86.70%;--y:30.80%;--w:5.31%;--r:0.08rad;--o:0.45;--d:0.68s;--ox:-42%;--oy:13%"><input class="toggle" type="checkbox" aria-label="Глаз 14"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:91.82%;--y:29.07%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.75s;--ox:-42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 15"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:97.41%;--y:27.93%;--w:5.31%;--r:0.02rad;--o:0.45;--d:0.83s;--ox:-42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 16"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:3.83%;--y:32.36%;--w:5.31%;--r:0.03rad;--o:0.45;--d:0.79s;--ox:42%;--oy:12%"><input class="toggle" type="checkbox" aria-label="Глаз 17"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:11.05%;--y:30.72%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.70s;--ox:42%;--oy:13%"><input class="toggle" type="checkbox" aria-label="Глаз 18"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:19.46%;--y:28.81%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.62s;--ox:42%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 19"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:29.06%;--y:27.40%;--w:5.31%;--r:0.23rad;--o:0.50;--d:0.54s;--ox:38%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 20"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:39.33%;--y:27.70%;--w:5.31%;--r:0.38rad;--o:0.57;--d:0.47s;--ox:19%;--oy:14%"><input class="toggle" type="checkbox" aria-label="Глаз 21"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:49.08%;--y:30.84%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:2%;--oy:13%"><input class="toggle" type="checkbox" aria-label="Глаз 22"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:56.80%;--y:36.44%;--w:5.30%;--r:0.68rad;--o:0.67;--d:0.36s;--ox:-12%;--oy:11%"><input class="toggle" type="checkbox" aria-label="Глаз 23"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:62.00%;--y:42.61%;--w:5.08%;--r:0.76rad;--o:0.69;--d:0.33s;--ox:-23%;--oy:8%"><input class="toggle" type="checkbox" aria-label="Глаз 24"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:65.59%;--y:47.48%;--w:5.08%;--r:0.76rad;--o:0.69;--d:0.33s;--ox:-29%;--oy:6%"><input class="toggle" type="checkbox" aria-label="Глаз 25"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:68.89%;--y:50.02%;--w:5.30%;--r:0.68rad;--o:0.67;--d:0.36s;--ox:-34%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 26"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:72.65%;--y:49.99%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:-41%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 27"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:76.92%;--y:47.76%;--w:5.31%;--r:0.38rad;--o:0.57;--d:0.47s;--ox:-42%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 28"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:81.56%;--y:44.26%;--w:5.31%;--r:0.23rad;--o:0.50;--d:0.54s;--ox:-42%;--oy:7%"><input class="toggle" type="checkbox" aria-label="Глаз 29"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:86.62%;--y:40.60%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.62s;--ox:-42%;--oy:9%"><input class="toggle" type="checkbox" aria-label="Глаз 30"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:92.00%;--y:37.70%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.70s;--ox:-42%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 31"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:97.51%;--y:35.91%;--w:5.31%;--r:0.03rad;--o:0.45;--d:0.79s;--ox:-42%;--oy:11%"><input class="toggle" type="checkbox" aria-label="Глаз 32"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:3.86%;--y:39.00%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.76s;--ox:42%;--oy:9%"><input class="toggle" type="checkbox" aria-label="Глаз 33"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:11.21%;--y:36.72%;--w:5.31%;--r:0.09rad;--o:0.45;--d:0.67s;--ox:42%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 34"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:20.12%;--y:34.12%;--w:5.31%;--r:0.18rad;--o:0.47;--d:0.58s;--ox:42%;--oy:12%"><input class="toggle" type="checkbox" aria-label="Глаз 35"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:30.23%;--y:32.09%;--w:5.31%;--r:0.33rad;--o:0.55;--d:0.49s;--ox:36%;--oy:12%"><input class="toggle" type="checkbox" aria-label="Глаз 36"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:41.01%;--y:32.60%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:16%;--oy:12%"><input class="toggle" type="checkbox" aria-label="Глаз 37"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:50.61%;--y:37.01%;--w:5.11%;--r:0.75rad;--o:0.69;--d:0.34s;--ox:-1%;--oy:11%"><input class="toggle" type="checkbox" aria-label="Глаз 38"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:57.05%;--y:44.21%;--w:4.62%;--r:0.95rad;--o:0.75;--d:0.27s;--ox:-15%;--oy:8%"><input class="toggle" type="checkbox" aria-label="Глаз 39"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:60.26%;--y:51.48%;--w:4.33%;--r:1.06rad;--o:0.78;--d:0.24s;--ox:-23%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 40"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:62.14%;--y:57.01%;--w:4.33%;--r:1.06rad;--o:0.78;--d:0.24s;--ox:-27%;--oy:2%"><input class="toggle" type="checkbox" aria-label="Глаз 41"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:64.73%;--y:60.33%;--w:4.62%;--r:0.95rad;--o:0.75;--d:0.27s;--ox:-31%;--oy:-0%"><input class="toggle" type="checkbox" aria-label="Глаз 42"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:68.90%;--y:61.09%;--w:5.11%;--r:0.75rad;--o:0.69;--d:0.34s;--ox:-35%;--oy:-1%"><input class="toggle" type="checkbox" aria-label="Глаз 43"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:74.30%;--y:59.05%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:-42%;--oy:0%"><input class="toggle" type="checkbox" aria-label="Глаз 44"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:80.08%;--y:54.98%;--w:5.31%;--r:0.33rad;--o:0.55;--d:0.49s;--ox:-42%;--oy:2%"><input class="toggle" type="checkbox" aria-label="Глаз 45"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:85.86%;--y:50.37%;--w:5.31%;--r:0.18rad;--o:0.47;--d:0.58s;--ox:-42%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 46"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:91.82%;--y:46.46%;--w:5.31%;--r:0.09rad;--o:0.45;--d:0.67s;--ox:-42%;--oy:6%"><input class="toggle" type="checkbox" aria-label="Глаз 47"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:97.48%;--y:43.95%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.76s;--ox:-42%;--oy:7%"><input class="toggle" type="checkbox" aria-label="Глаз 48"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:3.73%;--y:45.71%;--w:5.31%;--r:0.05rad;--o:0.45;--d:0.73s;--ox:42%;--oy:6%"><input class="toggle" type="checkbox" aria-label="Глаз 49"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:11.17%;--y:42.91%;--w:5.31%;--r:0.11rad;--o:0.45;--d:0.64s;--ox:42%;--oy:8%"><input class="toggle" type="checkbox" aria-label="Глаз 50"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:20.03%;--y:39.45%;--w:5.31%;--r:0.23rad;--o:0.49;--d:0.55s;--ox:42%;--oy:9%"><input class="toggle" type="checkbox" aria-label="Глаз 51"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:30.19%;--y:36.65%;--w:5.31%;--r:0.41rad;--o:0.58;--d:0.45s;--ox:36%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 52"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:40.95%;--y:36.96%;--w:5.31%;--r:0.66rad;--o:0.66;--d:0.36s;--ox:16%;--oy:10%"><input class="toggle" type="checkbox" aria-label="Глаз 53"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:49.95%;--y:41.78%;--w:4.65%;--r:0.93rad;--o:0.74;--d:0.28s;--ox:0%;--oy:9%"><input class="toggle" type="checkbox" aria-label="Глаз 54"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:54.92%;--y:49.33%;--w:4.02%;--r:1.18rad;--o:0.81;--d:0.20s;--ox:-12%;--oy:6%"><input class="toggle" type="checkbox" aria-label="Глаз 55"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:56.29%;--y:56.37%;--w:3.59%;--r:1.33rad;--o:0.86;--d:0.15s;--ox:-17%;--oy:2%"><input class="toggle" type="checkbox" aria-label="Глаз 56"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:56.71%;--y:61.72%;--w:3.59%;--r:1.33rad;--o:0.86;--d:0.15s;--ox:-18%;--oy:-1%"><input class="toggle" type="checkbox" aria-label="Глаз 57"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:58.56%;--y:65.96%;--w:4.02%;--r:1.18rad;--o:0.81;--d:0.20s;--ox:-20%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 58"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:63.06%;--y:68.54%;--w:4.65%;--r:0.93rad;--o:0.74;--d:0.28s;--ox:-27%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 59"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye eye--red" style="--x:69.85%;--y:68.06%;--w:5.31%;--r:0.66rad;--o:1.00;--d:0.36s;--ox:-36%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 60"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:77.33%;--y:64.47%;--w:5.31%;--r:0.41rad;--o:0.58;--d:0.45s;--ox:-42%;--oy:-2%"><input class="toggle" type="checkbox" aria-label="Глаз 61"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:84.41%;--y:59.50%;--w:5.31%;--r:0.23rad;--o:0.49;--d:0.55s;--ox:-42%;--oy:0%"><input class="toggle" type="checkbox" aria-label="Глаз 62"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:91.09%;--y:55.01%;--w:5.31%;--r:0.11rad;--o:0.45;--d:0.64s;--ox:-42%;--oy:2%"><input class="toggle" type="checkbox" aria-label="Глаз 63"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:97.27%;--y:51.90%;--w:5.31%;--r:0.05rad;--o:0.45;--d:0.73s;--ox:-42%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 64"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:3.44%;--y:52.66%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.72s;--ox:42%;--oy:3%"><input class="toggle" type="checkbox" aria-label="Глаз 65"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:10.66%;--y:49.45%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.63s;--ox:42%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 66"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:19.06%;--y:45.26%;--w:5.31%;--r:0.26rad;--o:0.51;--d:0.53s;--ox:42%;--oy:7%"><input class="toggle" type="checkbox" aria-label="Глаз 67"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:28.68%;--y:41.55%;--w:5.31%;--r:0.46rad;--o:0.60;--d:0.43s;--ox:38%;--oy:8%"><input class="toggle" type="checkbox" aria-label="Глаз 68"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:38.89%;--y:40.90%;--w:5.14%;--r:0.73rad;--o:0.69;--d:0.34s;--ox:21%;--oy:9%"><input class="toggle" type="checkbox" aria-label="Глаз 69"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye eye--red b2" style="--x:47.26%;--y:44.82%;--w:4.38%;--r:1.04rad;--o:1.00;--d:0.24s;--ox:6%;--oy:8%"><input class="toggle" type="checkbox" aria-label="Глаз 70"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:51.49%;--y:51.46%;--w:3.62%;--r:1.32rad;--o:0.86;--d:0.15s;--ox:-4%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 71"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:52.86%;--y:67.55%;--w:3.62%;--r:1.32rad;--o:0.86;--d:0.15s;--ox:-8%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 72"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:57.21%;--y:72.39%;--w:4.38%;--r:1.04rad;--o:0.77;--d:0.24s;--ox:-16%;--oy:-7%"><input class="toggle" type="checkbox" aria-label="Глаз 73"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:64.98%;--y:74.27%;--w:5.14%;--r:0.73rad;--o:0.69;--d:0.34s;--ox:-28%;--oy:-7%"><input class="toggle" type="checkbox" aria-label="Глаз 74"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:74.07%;--y:72.09%;--w:5.31%;--r:0.46rad;--o:0.60;--d:0.43s;--ox:-42%;--oy:-6%"><input class="toggle" type="checkbox" aria-label="Глаз 75"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:82.58%;--y:67.51%;--w:5.31%;--r:0.26rad;--o:0.51;--d:0.53s;--ox:-42%;--oy:-3%"><input class="toggle" type="checkbox" aria-label="Глаз 76"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:90.18%;--y:62.93%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.63s;--ox:-42%;--oy:-1%"><input class="toggle" type="checkbox" aria-label="Глаз 77"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:96.93%;--y:59.58%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.72s;--ox:-42%;--oy:0%"><input class="toggle" type="checkbox" aria-label="Глаз 78"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:3.07%;--y:59.97%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.72s;--ox:42%;--oy:-0%"><input class="toggle" type="checkbox" aria-label="Глаз 79"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:9.82%;--y:56.62%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.63s;--ox:42%;--oy:1%"><input class="toggle" type="checkbox" aria-label="Глаз 80"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:17.42%;--y:52.04%;--w:5.31%;--r:0.26rad;--o:0.51;--d:0.53s;--ox:42%;--oy:3%"><input class="toggle" type="checkbox" aria-label="Глаз 81"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:25.93%;--y:47.46%;--w:5.31%;--r:0.46rad;--o:0.60;--d:0.43s;--ox:42%;--oy:6%"><input class="toggle" type="checkbox" aria-label="Глаз 82"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:35.02%;--y:45.27%;--w:5.14%;--r:0.73rad;--o:0.69;--d:0.34s;--ox:28%;--oy:7%"><input class="toggle" type="checkbox" aria-label="Глаз 83"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:42.79%;--y:47.16%;--w:4.38%;--r:1.04rad;--o:0.77;--d:0.24s;--ox:16%;--oy:7%"><input class="toggle" type="checkbox" aria-label="Глаз 84"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:47.14%;--y:51.99%;--w:3.62%;--r:1.32rad;--o:0.86;--d:0.15s;--ox:8%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 85"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:48.51%;--y:68.09%;--w:3.62%;--r:1.32rad;--o:0.86;--d:0.15s;--ox:4%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 86"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:52.74%;--y:74.73%;--w:4.38%;--r:1.04rad;--o:0.77;--d:0.24s;--ox:-6%;--oy:-8%"><input class="toggle" type="checkbox" aria-label="Глаз 87"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:61.11%;--y:78.65%;--w:5.14%;--r:0.73rad;--o:0.69;--d:0.34s;--ox:-21%;--oy:-9%"><input class="toggle" type="checkbox" aria-label="Глаз 88"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:71.32%;--y:78.00%;--w:5.31%;--r:0.46rad;--o:0.60;--d:0.43s;--ox:-38%;--oy:-8%"><input class="toggle" type="checkbox" aria-label="Глаз 89"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:80.94%;--y:74.28%;--w:5.31%;--r:0.26rad;--o:0.51;--d:0.53s;--ox:-42%;--oy:-7%"><input class="toggle" type="checkbox" aria-label="Глаз 90"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:89.34%;--y:70.10%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.63s;--ox:-42%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 91"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:96.56%;--y:66.89%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.72s;--ox:-42%;--oy:-3%"><input class="toggle" type="checkbox" aria-label="Глаз 92"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:2.73%;--y:67.65%;--w:5.31%;--r:0.05rad;--o:0.45;--d:0.73s;--ox:42%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 93"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:8.91%;--y:64.54%;--w:5.31%;--r:0.11rad;--o:0.45;--d:0.64s;--ox:42%;--oy:-2%"><input class="toggle" type="checkbox" aria-label="Глаз 94"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:15.59%;--y:60.04%;--w:5.31%;--r:0.23rad;--o:0.49;--d:0.55s;--ox:42%;--oy:-0%"><input class="toggle" type="checkbox" aria-label="Глаз 95"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:22.67%;--y:55.08%;--w:5.31%;--r:0.41rad;--o:0.58;--d:0.45s;--ox:42%;--oy:2%"><input class="toggle" type="checkbox" aria-label="Глаз 96"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:30.15%;--y:51.49%;--w:5.31%;--r:0.66rad;--o:0.66;--d:0.36s;--ox:36%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 97"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:36.94%;--y:51.00%;--w:4.65%;--r:0.93rad;--o:0.74;--d:0.28s;--ox:27%;--oy:5%"><input class="toggle" type="checkbox" aria-label="Глаз 98"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:41.44%;--y:53.59%;--w:4.02%;--r:1.18rad;--o:0.81;--d:0.20s;--ox:20%;--oy:4%"><input class="toggle" type="checkbox" aria-label="Глаз 99"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:43.29%;--y:57.83%;--w:3.59%;--r:1.33rad;--o:0.86;--d:0.15s;--ox:18%;--oy:1%"><input class="toggle" type="checkbox" aria-label="Глаз 100"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:43.71%;--y:63.18%;--w:3.59%;--r:1.33rad;--o:0.86;--d:0.15s;--ox:17%;--oy:-2%"><input class="toggle" type="checkbox" aria-label="Глаз 101"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:45.08%;--y:70.22%;--w:4.02%;--r:1.18rad;--o:0.81;--d:0.20s;--ox:12%;--oy:-6%"><input class="toggle" type="checkbox" aria-label="Глаз 102"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:50.05%;--y:77.77%;--w:4.65%;--r:0.93rad;--o:0.74;--d:0.28s;--ox:-0%;--oy:-9%"><input class="toggle" type="checkbox" aria-label="Глаз 103"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:59.05%;--y:82.59%;--w:5.31%;--r:0.66rad;--o:0.66;--d:0.36s;--ox:-16%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 104"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:69.81%;--y:82.90%;--w:5.31%;--r:0.41rad;--o:0.58;--d:0.45s;--ox:-36%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 105"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:79.97%;--y:80.10%;--w:5.31%;--r:0.23rad;--o:0.49;--d:0.55s;--ox:-42%;--oy:-9%"><input class="toggle" type="checkbox" aria-label="Глаз 106"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:88.83%;--y:76.64%;--w:5.31%;--r:0.11rad;--o:0.45;--d:0.64s;--ox:-42%;--oy:-8%"><input class="toggle" type="checkbox" aria-label="Глаз 107"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:96.27%;--y:73.84%;--w:5.31%;--r:0.05rad;--o:0.45;--d:0.73s;--ox:-42%;--oy:-6%"><input class="toggle" type="checkbox" aria-label="Глаз 108"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:2.52%;--y:75.60%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.76s;--ox:42%;--oy:-7%"><input class="toggle" type="checkbox" aria-label="Глаз 109"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:8.18%;--y:73.09%;--w:5.31%;--r:0.09rad;--o:0.45;--d:0.67s;--ox:42%;--oy:-6%"><input class="toggle" type="checkbox" aria-label="Глаз 110"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:14.14%;--y:69.18%;--w:5.31%;--r:0.18rad;--o:0.47;--d:0.58s;--ox:42%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 111"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:19.92%;--y:64.57%;--w:5.31%;--r:0.33rad;--o:0.55;--d:0.49s;--ox:42%;--oy:-2%"><input class="toggle" type="checkbox" aria-label="Глаз 112"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:25.70%;--y:60.50%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:42%;--oy:-0%"><input class="toggle" type="checkbox" aria-label="Глаз 113"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:31.10%;--y:58.46%;--w:5.11%;--r:0.75rad;--o:0.69;--d:0.34s;--ox:35%;--oy:1%"><input class="toggle" type="checkbox" aria-label="Глаз 114"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:35.27%;--y:59.22%;--w:4.62%;--r:0.95rad;--o:0.75;--d:0.27s;--ox:31%;--oy:0%"><input class="toggle" type="checkbox" aria-label="Глаз 115"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:37.86%;--y:62.54%;--w:4.33%;--r:1.06rad;--o:0.78;--d:0.24s;--ox:27%;--oy:-2%"><input class="toggle" type="checkbox" aria-label="Глаз 116"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:39.74%;--y:68.07%;--w:4.33%;--r:1.06rad;--o:0.78;--d:0.24s;--ox:23%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 117"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:42.95%;--y:75.34%;--w:4.62%;--r:0.95rad;--o:0.75;--d:0.27s;--ox:15%;--oy:-8%"><input class="toggle" type="checkbox" aria-label="Глаз 118"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:49.39%;--y:82.54%;--w:5.11%;--r:0.75rad;--o:0.69;--d:0.34s;--ox:1%;--oy:-11%"><input class="toggle" type="checkbox" aria-label="Глаз 119"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:58.99%;--y:86.95%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:-16%;--oy:-12%"><input class="toggle" type="checkbox" aria-label="Глаз 120"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:69.77%;--y:87.46%;--w:5.31%;--r:0.33rad;--o:0.55;--d:0.49s;--ox:-36%;--oy:-12%"><input class="toggle" type="checkbox" aria-label="Глаз 121"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:79.88%;--y:85.42%;--w:5.31%;--r:0.18rad;--o:0.47;--d:0.58s;--ox:-42%;--oy:-12%"><input class="toggle" type="checkbox" aria-label="Глаз 122"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:88.79%;--y:82.83%;--w:5.31%;--r:0.09rad;--o:0.45;--d:0.67s;--ox:-42%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 123"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:96.14%;--y:80.55%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.76s;--ox:-42%;--oy:-9%"><input class="toggle" type="checkbox" aria-label="Глаз 124"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:2.49%;--y:83.64%;--w:5.31%;--r:0.03rad;--o:0.45;--d:0.79s;--ox:42%;--oy:-11%"><input class="toggle" type="checkbox" aria-label="Глаз 125"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:8.00%;--y:81.85%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.70s;--ox:42%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 126"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:13.38%;--y:78.94%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.62s;--ox:42%;--oy:-9%"><input class="toggle" type="checkbox" aria-label="Глаз 127"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:18.44%;--y:75.29%;--w:5.31%;--r:0.23rad;--o:0.50;--d:0.54s;--ox:42%;--oy:-7%"><input class="toggle" type="checkbox" aria-label="Глаз 128"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:23.08%;--y:71.79%;--w:5.31%;--r:0.38rad;--o:0.57;--d:0.47s;--ox:42%;--oy:-5%"><input class="toggle" type="checkbox" aria-label="Глаз 129"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:27.35%;--y:69.56%;--w:5.31%;--r:0.53rad;--o:0.62;--d:0.41s;--ox:41%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 130"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:31.11%;--y:69.53%;--w:5.30%;--r:0.68rad;--o:0.67;--d:0.36s;--ox:34%;--oy:-4%"><input class="toggle" type="checkbox" aria-label="Глаз 131"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:34.41%;--y:72.07%;--w:5.08%;--r:0.76rad;--o:0.69;--d:0.33s;--ox:29%;--oy:-6%"><input class="toggle" type="checkbox" aria-label="Глаз 132"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b1" style="--x:38.00%;--y:76.94%;--w:5.08%;--r:0.76rad;--o:0.69;--d:0.33s;--ox:23%;--oy:-8%"><input class="toggle" type="checkbox" aria-label="Глаз 133"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:43.20%;--y:83.11%;--w:5.30%;--r:0.68rad;--o:0.67;--d:0.36s;--ox:12%;--oy:-11%"><input class="toggle" type="checkbox" aria-label="Глаз 134"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye eye--red" style="--x:50.92%;--y:88.70%;--w:5.31%;--r:0.53rad;--o:1.00;--d:0.41s;--ox:-2%;--oy:-13%"><input class="toggle" type="checkbox" aria-label="Глаз 135"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:60.67%;--y:91.85%;--w:5.31%;--r:0.38rad;--o:0.57;--d:0.47s;--ox:-19%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 136"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:70.94%;--y:92.15%;--w:5.31%;--r:0.23rad;--o:0.50;--d:0.54s;--ox:-38%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 137"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:80.54%;--y:90.74%;--w:5.31%;--r:0.13rad;--o:0.45;--d:0.62s;--ox:-42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 138"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:88.95%;--y:88.83%;--w:5.31%;--r:0.06rad;--o:0.45;--d:0.70s;--ox:-42%;--oy:-13%"><input class="toggle" type="checkbox" aria-label="Глаз 139"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:96.17%;--y:87.18%;--w:5.31%;--r:0.03rad;--o:0.45;--d:0.79s;--ox:-42%;--oy:-12%"><input class="toggle" type="checkbox" aria-label="Глаз 140"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:2.59%;--y:91.62%;--w:5.31%;--r:0.02rad;--o:0.45;--d:0.83s;--ox:42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 141"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:8.18%;--y:90.48%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.75s;--ox:42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 142"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:13.30%;--y:88.75%;--w:5.31%;--r:0.08rad;--o:0.45;--d:0.68s;--ox:42%;--oy:-13%"><input class="toggle" type="checkbox" aria-label="Глаз 143"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:18.26%;--y:86.23%;--w:5.31%;--r:0.15rad;--o:0.45;--d:0.60s;--ox:42%;--oy:-12%"><input class="toggle" type="checkbox" aria-label="Глаз 144"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye eye--red b1" style="--x:22.66%;--y:83.78%;--w:5.31%;--r:0.24rad;--o:1.00;--d:0.54s;--ox:42%;--oy:-11%"><input class="toggle" type="checkbox" aria-label="Глаз 145"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:26.65%;--y:82.17%;--w:5.31%;--r:0.34rad;--o:0.55;--d:0.48s;--ox:42%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 146"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:30.49%;--y:82.12%;--w:5.31%;--r:0.43rad;--o:0.59;--d:0.45s;--ox:35%;--oy:-10%"><input class="toggle" type="checkbox" aria-label="Глаз 147"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b4" style="--x:34.57%;--y:84.00%;--w:5.31%;--r:0.49rad;--o:0.61;--d:0.42s;--ox:28%;--oy:-11%"><input class="toggle" type="checkbox" aria-label="Глаз 148"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:39.49%;--y:87.56%;--w:5.31%;--r:0.49rad;--o:0.61;--d:0.42s;--ox:19%;--oy:-13%"><input class="toggle" type="checkbox" aria-label="Глаз 149"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:45.95%;--y:91.81%;--w:5.31%;--r:0.43rad;--o:0.59;--d:0.45s;--ox:7%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 150"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b3" style="--x:54.11%;--y:95.35%;--w:5.31%;--r:0.34rad;--o:0.55;--d:0.48s;--ox:-7%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 151"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:63.38%;--y:97.18%;--w:5.31%;--r:0.24rad;--o:0.50;--d:0.54s;--ox:-24%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 152"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:72.79%;--y:97.27%;--w:5.31%;--r:0.15rad;--o:0.45;--d:0.60s;--ox:-41%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 153"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye b2" style="--x:81.64%;--y:96.39%;--w:5.31%;--r:0.08rad;--o:0.45;--d:0.68s;--ox:-42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 154"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:89.31%;--y:94.95%;--w:5.31%;--r:0.04rad;--o:0.45;--d:0.75s;--ox:-42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 155"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+<label class="eye" style="--x:96.31%;--y:93.89%;--w:5.31%;--r:0.02rad;--o:0.45;--d:0.83s;--ox:-42%;--oy:-14%"><input class="toggle" type="checkbox" aria-label="Глаз 156"><span class="eye__in"><img class="eye__shape" src="images/eye.svg" alt=""><img class="eye__shape eye__shape--red" src="images/eye-red.svg" alt=""><i class="eye__pupil"></i></span></label>
+        </div>
+
+        <i class="field__ring"></i>
+        <i class="field__dash"></i>
+        <label class="center">
+          <input class="toggle" type="checkbox" aria-label="Моргнуть всеми глазами" />
+          <img class="center__eye" src="images/center-eye.svg" alt="" />
+          <span class="center__look"><img class="center__pupil" src="images/center-pupil.svg" alt="" /></span>
+        </label>
+      </section>
+
+      <!-- 4. ВОРОНКИ -->
+      <section class="vortices">
+        <img class="vortices__pixels" src="images/pixels-paper.svg" alt="" />
+    <label class="vortex vortex--a">
+      <input class="toggle" type="checkbox" aria-label="Свернуть воронку: вход">
+      <img class="vortex__base" src="images/vortex-a-base.svg" alt="">
+      <img class="vortex__hole" src="images/vortex-a-hole.svg" alt="">
+      <span class="vortex__spin"><img class="vortex__spiral" src="images/vortex-a-spiral.svg" alt=""></span>
+      <img class="vortex__core" src="images/vortex-a-core.svg" alt="">
+    </label>
+    <label class="vortex vortex--b">
+      <input class="toggle" type="checkbox" aria-label="Свернуть воронку: выход">
+      <img class="vortex__base" src="images/vortex-b-base.svg" alt="">
+      <img class="vortex__hole" src="images/vortex-b-hole.svg" alt="">
+      <span class="vortex__spin"><img class="vortex__spiral" src="images/vortex-b-spiral.svg" alt=""></span>
+      <img class="vortex__core" src="images/vortex-b-core.svg" alt="">
+    </label>
+      </section>
+
+      <!-- 5. ПОДВАЛ -->
+      <footer class="footer">
+        <img class="footer__pixels" src="images/pixels-footer.svg" alt="" />
+        <div class="moons">
+      <label class="moon moon--0">
+        <input class="toggle" type="radio" name="moon" aria-label="новолуние — ничего не видно">
+        <img class="moon__img" src="images/moon-0.svg" alt="">
+      </label>
+      <label class="moon moon--1">
+        <input class="toggle" type="radio" name="moon" aria-label="тонкий серп — первый проблеск">
+        <img class="moon__img" src="images/moon-1.svg" alt="">
+      </label>
+      <label class="moon moon--2">
+        <input class="toggle" type="radio" name="moon" aria-label="растущая — свет прибавляется">
+        <img class="moon__img" src="images/moon-2.svg" alt="">
+      </label>
+      <label class="moon moon--3">
+        <input class="toggle" type="radio" name="moon" aria-label="четверть — половина правды">
+        <img class="moon__img" src="images/moon-3.svg" alt="">
+      </label>
+      <label class="moon moon--4">
+        <input class="toggle" type="radio" name="moon" aria-label="горбатая — почти видно">
+        <img class="moon__img" src="images/moon-4.svg" alt="">
+      </label>
+      <label class="moon moon--5">
+        <input class="toggle" type="radio" name="moon" aria-label="почти полная — глаза привыкают">
+        <img class="moon__img" src="images/moon-5.svg" alt="">
+      </label>
+      <label class="moon moon--6">
+        <input class="toggle" type="radio" name="moon" aria-label="полная — всё на виду">
+        <img class="moon__img" src="images/moon-6.svg" alt="">
+      </label>
+      <label class="moon moon--7">
+        <input class="toggle" type="radio" name="moon" aria-label="кровавая — это и есть морок">
+        <img class="moon__img" src="images/moon-7.svg" alt="">
+      </label>
+          <p class="moons__caps">
+      <span class="moons__cap moons__cap--def">когда гаснет свет</span>
+      <span class="moons__cap moons__cap--0">новолуние — ничего не видно</span>
+      <span class="moons__cap moons__cap--1">тонкий серп — первый проблеск</span>
+      <span class="moons__cap moons__cap--2">растущая — свет прибавляется</span>
+      <span class="moons__cap moons__cap--3">четверть — половина правды</span>
+      <span class="moons__cap moons__cap--4">горбатая — почти видно</span>
+      <span class="moons__cap moons__cap--5">почти полная — глаза привыкают</span>
+      <span class="moons__cap moons__cap--6">полная — всё на виду</span>
+      <span class="moons__cap moons__cap--7">кровавая — это и есть морок</span>
+          </p>
+        </div>
+        <i class="footer__line"></i>
+        <p class="footer__meta footer__meta--left">MOROK ART SPACE</p>
+      </footer>
+
+    </main>
+  </body>
+</html>

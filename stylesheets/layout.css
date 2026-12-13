@@ -1,0 +1,399 @@
+/* ===== Базовые стили для десктопа (макет 1280 px, масштабируется через --u) ===== */
+:root {
+  --u: calc(min(100vw, 1920px) / 1280);
+  --fs: 1;
+  --black: #0a0a0a;
+  --white: #f4f1ec;
+  --red: #e10600;
+  --sans: "Inter Display", "Inter", Arial, sans-serif;
+  --serif: "FreeSerif", "Times New Roman", Georgia, serif;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--sans);
+  overflow-x: hidden;
+}
+
+.poster {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+/* Скрытые чекбоксы/радио: состояния «по клику» без скриптов */
+.toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+label:has(.toggle:focus-visible) {
+  outline: 2px solid var(--red);
+  outline-offset: 4px;
+}
+
+/* Универсальная геометрия: --l --t --w --h в «пикселях макета» */
+.hero > .g,
+.hero__rays,
+.hero__rings,
+.hero__ticks,
+.hero__dash,
+.hero__pixels,
+.disc,
+.figure,
+.hood-eye,
+.keyhole {
+  position: absolute;
+  left: calc(var(--u) * var(--l));
+  top: calc(var(--u) * var(--t));
+  width: calc(var(--u) * var(--w));
+  height: calc(var(--u) * var(--h));
+}
+.hero label img,
+.hero .hood-eye img {
+  width: 100%;
+  height: 100%;
+}
+
+/* ===== 1. ГЕРОЙ ===== */
+.hero {
+  position: relative;
+  height: calc(var(--u) * 1260);
+  background: var(--black);
+  overflow: hidden;
+}
+.hero__rays,
+.hero__rings,
+.hero__pixels { --l: 0; --t: 0; --w: 1280; --h: 1260; pointer-events: none; }
+/* центр лучей и колец — точка (640, 470), а не центр блока */
+.hero__rays,
+.hero__rings { transform-origin: 50% 37.3%; }
+.hero__ticks { --l: 220; --t: 50; --w: 840; --h: 840; pointer-events: none; }
+.hero__dash { --l: 280; --t: 110; --w: 720; --h: 720; pointer-events: none; }
+
+.disc { --l: 340; --t: 170; --w: 600; --h: 600; border-radius: 50%; }
+.disc__base,
+.disc__clip,
+.disc__shadow,
+.disc__eclipse {
+  position: absolute;
+  inset: 0;
+}
+.disc__clip {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.figure {
+  --l: 290; --t: 140; --w: 700; --h: 700;
+  pointer-events: none;
+}
+/* кликабельна только форма плаща (прозрачная зона-«якорь» внутри label) */
+.figure__hit {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+  cursor: pointer;
+  clip-path: polygon(50% 1.4%, 64.6% 27%, 79.4% 46%, 99% 96%, 1% 96%, 20.6% 46%, 35.4% 27%);
+}
+.hood-eye { --l: 600; --t: 316; --w: 80; --h: 28; pointer-events: none; }
+.hood-eye__lid { position: absolute; inset: 0; }
+.hood-eye__pupil {
+  position: absolute;
+  left: 40%;
+  top: -3.5%;
+  width: 20% !important;
+  height: 107% !important;
+}
+.keyhole { --l: 610; --t: 540; --w: 60; --h: 142; }
+.keyhole img { position: absolute; inset: 0; }
+
+.hero__ground {
+  --l: 0; --t: 830; --w: 1280; --h: 3;
+  background: var(--white);
+}
+
+/* заголовок MOROK из пяти слоёв-букв */
+.title {
+  position: absolute;
+  left: 0;
+  top: calc(var(--u) * 862);
+  width: 100%;
+  height: calc(var(--u) * 330);
+}
+.letter {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  left: calc(var(--u) * var(--l));
+  width: calc(var(--u) * var(--w));
+}
+.letter--0 { --l: 40; --w: 276; }
+.letter--1 { --l: 330; --w: 216; }
+.letter--2 { --l: 560; --w: 221; }
+.letter--3 { --l: 795; --w: 216; }
+.letter--4 { --l: 1025; --w: 221; }
+.letter__mask {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.letter__mask img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero__bar {
+  position: absolute; left: calc(var(--u) * 40); top: calc(var(--u) * 1218);
+  width: calc(var(--u) * 120); height: calc(var(--u) * 9); background: var(--red);
+}
+.hero__bar-line {
+  position: absolute; left: calc(var(--u) * 40); top: calc(var(--u) * 1222);
+  width: calc(var(--u) * 1200); height: 1px; background: var(--white); opacity: 0.5;
+}
+
+/* ===== 2. БЕГУЩАЯ СТРОКА ===== */
+.marquee {
+  background: var(--white);
+  padding-bottom: calc(var(--u) * 6);
+}
+.marquee__label {
+  display: block;
+  position: relative;
+  height: calc(var(--u) * 170);
+  overflow: hidden;
+  background: var(--red);
+  color: var(--black);
+}
+.marquee__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 100%;
+  font: 900 calc(var(--u) * 120) / 1 var(--sans);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.marquee__group {
+  display: flex;
+  align-items: center;
+}
+.marquee__word { padding-bottom: calc(var(--u) * 8); }
+.marquee__star {
+  display: block;
+  width: calc(var(--u) * 88);
+  height: calc(var(--u) * 88);
+  margin: 0 calc(var(--u) * 42);
+  background: currentColor;
+  clip-path: polygon(50.0% 2.0%, 54.8% 38.5%, 83.9% 16.1%, 61.5% 45.2%, 98.0% 50.0%, 61.5% 54.8%, 83.9% 83.9%, 54.8% 61.5%, 50.0% 98.0%, 45.2% 61.5%, 16.1% 83.9%, 38.5% 54.8%, 2.0% 50.0%, 38.5% 45.2%, 16.1% 16.1%, 45.2% 38.5%);
+}
+
+/* ===== 3. ПОЛЕ ГЛАЗ ===== */
+.field {
+  position: relative;
+  height: calc(var(--u) * 1064);
+  background: var(--black);
+  overflow: hidden;
+}
+.field__h {
+  position: absolute;
+  top: calc(var(--u) * 66);
+  font: italic 400 calc(var(--u) * 74) / 1.03 var(--serif);
+  z-index: 3;
+}
+.field__h--left { left: calc(var(--u) * 40); }
+.field__h--right { right: calc(var(--u) * 40); text-align: right; color: var(--red); }
+
+.field__eyes {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 18%, #000 25%, #000 91%, transparent 97%);
+  mask-image: linear-gradient(to bottom, transparent 18%, #000 25%, #000 91%, transparent 97%);
+}
+.eye {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  aspect-ratio: 68 / 27;
+  opacity: var(--o);
+  transform: translate(-50%, -50%) rotate(var(--r)) scale(var(--s, 1));
+}
+.eye__in {
+  position: absolute;
+  inset: 0;
+}
+.eye__shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.eye__shape--red { opacity: 0; }
+.eye--red .eye__shape--red { opacity: 1; }
+.eye__pupil {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 41.7%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--black);
+  transform: translate(calc(-50% + var(--ox)), calc(-50% + var(--oy)));
+}
+.eye__pupil::after {
+  content: "";
+  position: absolute;
+  left: 20%;
+  top: 14%;
+  width: 22%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--white);
+}
+
+.field__ring,
+.field__dash {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.field__ring {
+  left: calc(var(--u) * 490); top: calc(var(--u) * 486);
+  width: calc(var(--u) * 300); height: calc(var(--u) * 300);
+  border: 1px solid rgba(244, 241, 236, 0.25);
+}
+.field__dash {
+  left: calc(var(--u) * 450); top: calc(var(--u) * 446);
+  width: calc(var(--u) * 380); height: calc(var(--u) * 380);
+  border: calc(var(--u) * 3) dotted rgba(225, 6, 0, 0.6);
+}
+.center {
+  position: absolute;
+  left: calc(var(--u) * 522);
+  top: calc(var(--u) * 576);
+  width: calc(var(--u) * 236);
+  height: calc(var(--u) * 120);
+}
+.center__eye { position: absolute; inset: 0; width: 100%; height: 100%; }
+.center__look {
+  position: absolute;
+  left: calc(var(--u) * 84);
+  top: calc(var(--u) * 4);
+  width: calc(var(--u) * 68);
+  height: calc(var(--u) * 112);
+}
+.center__pupil { width: 100%; height: 100%; }
+
+/* ===== 4. ВОРОНКИ ===== */
+.vortices {
+  position: relative;
+  height: calc(var(--u) * 780);
+  background: var(--white);
+  color: var(--black);
+  overflow: hidden;
+}
+.vortices__pixels {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+  pointer-events: none;
+}
+.vortex {
+  position: absolute;
+  top: calc(var(--u) * 110);
+  width: calc(var(--u) * 600);
+  height: calc(var(--u) * 600);
+  border-radius: 50%;
+  overflow: hidden;
+}
+.vortex--a { left: calc(var(--u) * 30); }
+.vortex--b { left: calc(var(--u) * 650); }
+.vortex img,
+.vortex__spin {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.vortex .vortex__core {
+  inset: auto;
+  left: 50%;
+  top: 50%;
+  width: 23.33%;
+  height: 23.33%;
+  transform: translate(-50%, -50%);
+}
+
+/* ===== 5. ПОДВАЛ ===== */
+.footer {
+  position: relative;
+  height: calc(var(--u) * 400);
+  background: var(--black);
+  overflow: hidden;
+}
+.footer__pixels {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+  pointer-events: none;
+}
+.moons { position: absolute; inset: 0; }
+.moon {
+  position: absolute;
+  top: calc(var(--u) * 90);
+  left: calc(var(--u) * var(--l));
+  width: calc(var(--u) * 80);
+  height: calc(var(--u) * 80);
+}
+.moon img { width: 100%; height: 100%; }
+.moon--0 { --l: 60; }
+.moon--1 { --l: 214.3; }
+.moon--2 { --l: 368.6; }
+.moon--3 { --l: 522.9; }
+.moon--4 { --l: 677.1; }
+.moon--5 { --l: 831.4; }
+.moon--6 { --l: 985.7; }
+.moon--7 { --l: 1140; }
+.moons__caps {
+  position: absolute;
+  left: 0; width: 100%;
+  top: calc(var(--u) * 190);
+  height: calc(var(--u) * 120);
+}
+.moons__cap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font: italic 400 calc(var(--u) * 56) / 1.1 var(--serif);
+  letter-spacing: 0.01em;
+  opacity: 0;
+}
+.moons__cap--def { opacity: 1; font-size: calc(var(--u) * 104); }
+.footer__line {
+  position: absolute; left: calc(var(--u) * 40); top: calc(var(--u) * 360);
+  width: calc(var(--u) * 1200); height: 1px; background: var(--white); opacity: 0.4;
+}
+.footer__meta { position: absolute; top: calc(var(--u) * 374); }
+.footer__meta--left {
+  left: calc(var(--u) * 40);
+  font: 500 calc(var(--u) * 13 * var(--fs)) / 1 var(--sans); letter-spacing: 0.3em;
+}
+
+/* полоса прогресса прокрутки */
+.progress {
+  position: fixed;
+  left: 0; top: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--red);
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 50;
+  pointer-events: none;
+}
